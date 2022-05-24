@@ -1,4 +1,5 @@
 Ở bài này chúng ta sẽ tập trung vào các bước riêng lẻ từ đầu đến cuối và chu trình liên tục của một Ứng dụng trong thế giới DevOps.
+
 ![](https://github.com/ngocdh411/90DaysDevOps/blob/main/Day5_DevOps8.png)
 
 # Plan
