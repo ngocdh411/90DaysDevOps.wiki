@@ -26,6 +26,7 @@ Container OS được cách ly với host OS và là môi trường mà chúng t
 
 # Stackable Unification File System (Unionfs) là gì?
 Unionfs được sử dụng để tạo Docker image. Unionfs là một file system cho phép bạn xếp chồng một số thư mục, được gọi là các branch, theo cách mà nó xuất hiện như thể nội dung được hợp nhất. Tuy nhiên, nội dung được giữ riêng biệt. Unionfs cho phép bạn thêm và xóa các branch khi bạn xây dựng file system của mình.
+
 ![](https://github.com/ngocdh411/90DaysDevOps/blob/main/Screenshot%202022-05-25%20161025.png)
 
 Ví dụ: giả sử chúng ta đang xây dựng một image cho ứng dụng web của mình. Chúng ta sẽ xếp lớp bản phân phối Ubuntu làm base image ở trên boot file system. Tiếp theo, chúng ta sẽ cài đặt Nginx và ứng dụng web. Chúng ta đang xếp lớp một cách hiệu quả Nginx và ứng dụng web lên trên image Ubuntu gốc. Lớp writable cuối cùng được tạo ra sau khi container được chạy từ image. Tuy nhiên, lớp này sẽ không còn tồn tại nếu container bị destroy.
