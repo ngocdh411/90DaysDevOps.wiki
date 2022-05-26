@@ -55,7 +55,7 @@ Chúng ta cũng cần tính đến các khía cạnh cấu hình như storage v�
 
 Không phải tất cả các ứng dụng sẽ được hưởng lợi từ quá trình container hóa. Trong những trường hợp như vậy, việc sử dụng máy ảo có thể có ý nghĩa hơn.
 
-## Giám sắt dịch vụ
+## Giám sát dịch vụ
 Việc quản lý các ứng dụng và container phức tạp hơn so với triển khai VM truyền thống. Các tính năng ghi nhật ký tồn tại cho chúng ta biết về trạng thái của các container đang chạy. Tuy nhiên, thông tin chi tiết hơn về các service bên trong container khó theo dõi hơn.
 
 Ví dụ: Docker cung cấp cho chúng ta lệnh docker stats. Lệnh này trả về thông tin cho container như phần trăm sử dụng CPU, phần trăm sử dụng bộ nhớ, I / O được ghi vào đĩa, gửi và nhận dữ liệu mạng và process ID được assigned. Thông tin này hữu ích như một luồng dữ liệu tức thì, tuy nhiên không có sự tổng hợp nào được thực hiện vì dữ liệu không được lưu trữ. Chúng ta sẽ phải cài đặt phần mềm của bên thứ ba để thu thập dữ liệu có ý nghĩa trong một khoảng thời gian.
