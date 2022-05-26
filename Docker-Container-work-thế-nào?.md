@@ -89,7 +89,7 @@ Nhiều container có thể đồng thời sử dụng cùng các volume. Các v
 ## Bind mount
 Bind mount về mặt khái niệm thì cũng giống như volume, tuy nhiên, thay vì sử dụng một thư mục cụ thể, bạn có thể mount bất kỳ tệp hoặc thư mục nào trên host machine.
 
-Bind mount có chức năng hạn chế so với volume, và mặc dù chúng hoạt động hiệu quả hơn, chúng phụ thuộc vào host có cấu trúc thư mục cụ thể.
+Bind mount có chức năng hạn chế so với volume, và mặc dù chúng hoạt động hiệu quả hơn, chúng phụ thuộc vào host có cấu trúc thư mục cụ thể. Content của file có thể sẽ được host thay đổi và được sử dụng bởi cả container và host. Ví dụ, bind mount storage option sẽ là lựa chọn tốt nhất cho phép host và container chia sẻ tệp để quản lý độ phân giải của máy chủ định danh, ví dụ: file resolve.conf trên Linux.
 
 Volume được coi là chiến lược lưu trữ dữ liệu được ưu tiên sử dụng với container.
 
