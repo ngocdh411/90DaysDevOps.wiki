@@ -33,7 +33,7 @@ Vì các container có trọng lượng nhẹ nên chúng không bị chậm khi
 ## Cung cấp ứng dụng
 Với Docker, container trở thành đơn vị được sử dụng để phân phối các ứng dụng. Khái niệm này đảm bảo rằng chúng ta có một định dạng container chuẩn hóa được sử dụng bởi cả developer và team vận hành. Các developer có thể tập trung vào việc phát triển phần mềm và team vận hành triển khai và quản lý phần mềm.
 
-Chúng ta có thể sử dụng container trong mọi bước của hệ thống triển khai sau khi team Dev publish một phiên bản dựng ứng dụng. Các container là ứng cử viên lý tưởng để tích hợp liên tục và tăng tốc thời gian từ Dev lên Production.
+Chúng ta có thể sử dụng container trong mọi bước của hệ thống triển khai sau khi team Dev publish một phiên bản ứng dụng. Các container là ứng cử viên lý tưởng để tích hợp liên tục và tăng tốc thời gian từ Dev lên Production.
 
 ## Quản lý môi trường hosting
 Chúng ta cấu hình môi trường ứng dụng trong nội bộ vùng chứa. Việc này cung cấp sự linh hoạt cho team vận hành để quản lý môi trường của ứng dụng chặt chẽ hơn. Chúng ta có thể theo dõi các bản cập nhật hệ điều hành và áp dụng các bản vá bảo mật một lần và triển khai updated container nếu cần.
